@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — GintiPOS</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f4f6f5;
+      color: #111817;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: #fff;
+      border: 1px solid #d9e1dd;
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 { margin: 0 0 6px; font-size: 26px; }
+    h2 { margin: 24px 0 8px; font-size: 17px; color: #0f524c; }
+    p, li { font-size: 14px; color: #2b3633; }
+    .meta { font-size: 12px; color: #4b5954; margin-bottom: 18px; }
+    .callout {
+      background: #e6f6f4;
+      border: 1px solid #99f6e4;
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 13px;
+      color: #0f524c;
+      margin: 14px 0;
+    }
+    a { color: #0f766e; }
+  </style>
+</head>
+<body>
+  <main>
+    <p style="margin:0 0 12px;font-size:13px;"><a href="./" style="font-weight:700;text-decoration:none;">← Back to GintiPOS</a></p>
+    <h1>Privacy Policy — GintiPOS</h1>
+    <p class="meta">Effective date: December 25, 2026 · Aligned with India's DPDP Act, 2023 &amp; IT Act, 2000</p>
+
+    <div class="callout">
+      <strong>Short summary:</strong> GintiPOS only stores your <strong>shop account login and subscription details</strong> on our servers (Supabase). All of your <strong>items, bills, GST figures, and customer udhar khata stay locally on your phone</strong> and are not uploaded to our servers.
+    </div>
+
+    <h2>1. Personal Data We Collect (Account &amp; Subscription)</h2>
+    <p>When a shop account is created and used with GintiPOS, we process:</p>
+    <ul>
+      <li>Login email address and securely hashed authentication credentials (managed by Supabase Auth)</li>
+      <li>Shop name, owner name, phone number, and optional admin notes</li>
+      <li>Subscription status (active/suspended), expiry date, maximum allowed devices, and offline grace setting</li>
+      <li>Random device identifier(s) and basic device label (e.g., Android App) used solely for device-limit enforcement and support</li>
+    </ul>
+
+    <h2>2. Data Stored Only on Your Device</h2>
+    <p>The following data lives strictly inside your phone's local database (IndexedDB) and any backup files you choose to export:</p>
+    <ul>
+      <li>Product catalog, barcodes, prices, GST rates, and optional stock counts</li>
+      <li>Bills, invoices, payment records, and daily sales summaries (<em>hisaab</em>)</li>
+      <li>Customer names, phone numbers, and <em>udhar khata</em> balances</li>
+    </ul>
+    <p>We do not access, collect, sell, or share your end-customers' data. Shopkeepers are responsible for obtaining customer permission before saving phone numbers or sending WhatsApp bills/reminders.</p>
+
+    <h2>3. Purpose of Processing</h2>
+    <ul>
+      <li>Authenticating shop accounts and enforcing subscription validity and device limits</li>
+      <li>Providing customer support, renewals, and maintenance notices</li>
+      <li>Protecting against unauthorized credential sharing or abuse</li>
+    </ul>
+
+    <h2>4. Permissions Used on Android</h2>
+    <ul>
+      <li><strong>Internet:</strong> login, subscription checks, live settings, and support links</li>
+      <li><strong>Camera:</strong> live barcode scanning on the billing screen only (no photos or videos are recorded or uploaded)</li>
+      <li><strong>Vibrate:</strong> tactile feedback when a barcode is scanned</li>
+      <li><strong>Local Downloads (Export Only):</strong> saves user-requested backups and CSV exports directly into <code>Downloads/GintiPOS/</code> (uses Android <code>MediaStore.Downloads</code> with no permission prompt on Android 10+; optional <code>WRITE_EXTERNAL_STORAGE</code> on Android 6–9 only)</li>
+    </ul>
+    <p>GintiPOS requests <strong>no</strong> access to your Contacts, SMS, Call Logs, Location, or Microphone, and contains <strong>no</strong> advertising SDKs or third-party analytics trackers.</p>
+
+    <h2>5. Backups &amp; Security Safeguards</h2>
+    <p>Data in transit uses HTTPS/TLS. Supabase database access is protected with Row-Level Security (RLS). Android cloud Auto Backup is disabled (<code>allowBackup="false"</code>) to prevent unintended copying of device bindings.</p>
+    <p>Plain <code>.json</code> backups exported by the user are readable text. We recommend using <strong>Password-Locked Backup (<code>.gintipos.enc</code>, AES-256-GCM)</strong> before saving backups to Google Drive or sharing them via WhatsApp.</p>
+
+    <h2>6. Data Retention, Correction &amp; Erasure Rights</h2>
+    <p>Account data is kept while your subscription is active or as needed for support. Under the DPDP Act, 2023, you may request correction or permanent deletion of your account data at any time. When an account is deleted by the administrator, the login and subscription record are removed and identifying details are scrubbed from audit logs.</p>
+
+    <h2>7. Grievance &amp; Support Contact</h2>
+    <p>For privacy questions, corrections, or deletion requests, contact the app operator at:</p>
+    <ul>
+      <li><strong>Email:</strong> gintipos@gmail.com</li>
+      <li><strong>Terms of Service:</strong> <a href="./terms.html">terms.html</a></li>
+    </ul>
+
+    <p class="meta">For business address or updated contact requests, email gintipos@gmail.com.</p>
+  </main>
+</body>
+</html>

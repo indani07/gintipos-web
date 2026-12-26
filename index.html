@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GintiPOS — Simple Offline Billing, UPI QR &amp; Udhar Khata for Indian Shops</title>
+  <meta
+    name="description"
+    content="Turn your Android phone into a fast shop billing counter. Scan barcodes, bill loose items by weight or rupees, show exact-amount UPI QR codes, share WhatsApp bills, and manage udhar khata offline in English, Hinglish, Hindi, and Marathi."
+  />
+  <meta name="theme-color" content="#0f766e" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg" />
+  <link rel="apple-touch-icon" href="./assets/icon-512.png" />
+
+  <!-- Open Graph / link preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="GintiPOS — Shop Billing, UPI QR &amp; Udhar Khata" />
+  <meta
+    property="og:description"
+    content="Fast, offline-first Android billing for Indian retail &amp; kirana shops. 4 languages, local-only data, zero ads."
+  />
+  <meta property="og:image" content="./assets/icon-512.png" />
+  <meta property="og:url" content="https://indani07.github.io/gintipos-web/" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="GintiPOS home">
+        <img src="./assets/icon.svg" alt="" width="34" height="34" class="brand-icon" />
+        <span class="brand-name">GintiPOS</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#privacy">Privacy</a>
+      </nav>
+
+      <a href="#get-access" class="btn btn-primary btn-sm">Get Access</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Offline-First Android POS
+          </div>
+          <h1>Fast shop billing, right on your Android phone.</h1>
+          <p class="hero-lead">
+            Scan packaged barcodes, bill loose items by weight or rupees, display exact-amount UPI QR codes, send itemized WhatsApp bills, and track <em>udhar khata</em> — with all shop data stored privately on your own phone.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              class="btn btn-primary btn-lg"
+              href="mailto:gintipos@gmail.com?subject=GintiPOS%20Access%20%26%20Download%20Request&amp;body=Hello%20GintiPOS%20Team%2C%0A%0AI%20would%20like%20to%20request%20access%20and%20the%20Android%20download%20link%20for%20my%20shop.%0A%0AShop%20name%3A%20%0ACity%3A%20"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              Request App Download
+            </a>
+            <a class="btn btn-secondary btn-lg" href="#screenshots">See App Screens</a>
+          </div>
+
+          <div class="hero-meta">
+            <span>Android 6.0+</span>
+            <span aria-hidden="true">·</span>
+            <span>No Ads or Trackers</span>
+            <span aria-hidden="true">·</span>
+            <span>Coming soon on Indus Appstore &amp; Samsung Galaxy Store</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="GintiPOS app preview">
+          <div class="phone-frame phone-back" aria-hidden="true">
+            <div class="phone-notch"></div>
+            <img
+              src="./assets/screenshots/03-upi-qr-checkout.png"
+              alt=""
+              width="1080"
+              height="1920"
+            />
+          </div>
+          <div class="phone-frame phone-front">
+            <div class="phone-notch"></div>
+            <img
+              src="./assets/screenshots/01-billing-pos.png"
+              alt="GintiPOS Billing POS screen showing packaged and loose kirana items with a live cart bar"
+              width="1080"
+              height="1920"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust strip -->
+    <section class="trust-strip" aria-label="Key highlights">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <strong>Offline Ready</strong>
+          <span>Keep billing smoothly even when mobile internet drops</span>
+        </div>
+        <div class="trust-item">
+          <strong>Local-Only Data</strong>
+          <span>Bills, items, and khata stay inside your own device</span>
+        </div>
+        <div class="trust-item">
+          <strong>4 Indian Languages</strong>
+          <span>Switch instantly between English, Hinglish, हिंदी &amp; मराठी</span>
+        </div>
+        <div class="trust-item">
+          <strong>Direct Email Support</strong>
+          <span>Simple B2B shop accounts via gintipos@gmail.com</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Screenshots -->
+    <section id="screenshots" class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Inside the App</p>
+          <h2>Built for real counter speed, on any phone or tablet</h2>
+          <p class="section-sub">
+            High-contrast light screens and large touch targets make billing easy under bright shop lighting. Tap any screen below to explore.
+          </p>
+        </div>
+
+        <div class="screen-tabs" role="tablist" aria-label="App screenshots">
+          <button type="button" class="screen-tab is-active" role="tab" aria-selected="true" data-index="0">Billing POS</button>
+          <button type="button" class="screen-tab" role="tab" aria-selected="false" data-index="1">Cart &amp; GST</button>
+          <button type="button" class="screen-tab" role="tab" aria-selected="false" data-index="2">UPI QR</button>
+          <button type="button" class="screen-tab" role="tab" aria-selected="false" data-index="3">Items</button>
+          <button type="button" class="screen-tab" role="tab" aria-selected="false" data-index="4">Udhar Khata</button>
+          <button type="button" class="screen-tab" role="tab" aria-selected="false" data-index="5">Daily Hisaab</button>
+          <button type="button" class="screen-tab" role="tab" aria-selected="false" data-index="6">Languages</button>
+        </div>
+
+        <div class="showcase-grid">
+          <div class="showcase-stage">
+            <button type="button" class="stage-nav" id="prevScreen" aria-label="Previous screenshot">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m15 18-6-6 6-6" />
+              </svg>
+            </button>
+            <div class="phone-frame phone-showcase">
+              <div class="phone-notch"></div>
+              <img
+                id="activeScreenImg"
+                src="./assets/screenshots/01-billing-pos.png"
+                alt="Billing POS screen showing items grid and live cart total"
+                width="1080"
+                height="1920"
+              />
+            </div>
+            <button type="button" class="stage-nav" id="nextScreen" aria-label="Next screenshot">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m9 18 6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="showcase-copy">
+            <span class="screen-counter" id="screenCounter">Screen 1 of 7</span>
+            <h3 id="screenTitle">Fast Counter Billing Grid</h3>
+            <p id="screenDesc">
+              Tap favorite items, scan barcodes with the camera or a USB/Bluetooth scanner gun, or search by name and short code. The live cart total stays anchored right above the bottom bar.
+            </p>
+            <ul id="screenBullets" class="feature-bullets">
+              <li>Packaged items &amp; loose goods side by side</li>
+              <li>Full-screen Counter Mode for staff</li>
+              <li>Works cleanly on small phones &amp; wide tablets</li>
+            </ul>
+
+            <div class="thumb-strip" aria-label="Thumbnail selector">
+              <button type="button" class="thumb is-active" data-index="0" aria-label="Show Billing POS screenshot">
+                <img src="./assets/screenshots/01-billing-pos.png" alt="" loading="lazy" />
+              </button>
+              <button type="button" class="thumb" data-index="1" aria-label="Show Cart and GST screenshot">
+                <img src="./assets/screenshots/02-cart-bill.png" alt="" loading="lazy" />
+              </button>
+              <button type="button" class="thumb" data-index="2" aria-label="Show UPI QR Checkout screenshot">
+                <img src="./assets/screenshots/03-upi-qr-checkout.png" alt="" loading="lazy" />
+              </button>
+              <button type="button" class="thumb" data-index="3" aria-label="Show Items Catalog screenshot">
+                <img src="./assets/screenshots/04-items-catalog.png" alt="" loading="lazy" />
+              </button>
+              <button type="button" class="thumb" data-index="4" aria-label="Show Udhar Khata screenshot">
+                <img src="./assets/screenshots/05-udhar-khata.png" alt="" loading="lazy" />
+              </button>
+              <button type="button" class="thumb" data-index="5" aria-label="Show Daily Hisaab screenshot">
+                <img src="./assets/screenshots/06-daily-hisaab.png" alt="" loading="lazy" />
+              </button>
+              <button type="button" class="thumb" data-index="6" aria-label="Show Settings and Languages screenshot">
+                <img src="./assets/screenshots/07-settings-languages.png" alt="" loading="lazy" />
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Grid -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Everything a Shop Needs</p>
+          <h2>Simple daily tools without complicated accounting clutter</h2>
+          <p class="section-sub">
+            Designed for kirana stores, general stores, provision shops, and small retail counters across India.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 7V5a2 2 0 0 1 2-2h2" />
+                <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+                <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+                <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+                <line x1="7" x2="7" y1="8" y2="16" />
+                <line x1="12" x2="12" y1="8" y2="16" />
+                <line x1="17" x2="17" y1="8" y2="16" />
+              </svg>
+            </div>
+            <h3>3-Way Barcode Billing</h3>
+            <p>Scan with your phone camera (with flash &amp; beep), plug in a USB/Bluetooth scanner gun, or type item names and short codes.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" />
+                <path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" />
+                <path d="M7 21h10" />
+                <path d="M12 3v18" />
+                <path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2" />
+              </svg>
+            </div>
+            <h3>Loose Items (Khula Saamaan)</h3>
+            <p>Add dal, rice, sugar, or oil in seconds — either by weight (g, kg, ml, L) or by exact rupee amount like ₹50 or ₹100.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="6" height="6" x="3" y="3" rx="1" />
+                <rect width="6" height="6" x="15" y="3" rx="1" />
+                <rect width="6" height="6" x="3" y="15" rx="1" />
+                <path d="M15 15h2v2h-2z" />
+                <path d="M19 15h2v6h-6v-2" />
+              </svg>
+            </div>
+            <h3>Dynamic UPI QR Checkout</h3>
+            <p>Generate a scannable exact-amount UPI QR for every bill using your own UPI ID, paired with a quick payment-verification reminder.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="20" height="12" x="2" y="6" rx="2" />
+                <circle cx="12" cy="12" r="2" />
+                <path d="M6 12h.01M18 12h.01" />
+              </svg>
+            </div>
+            <h3>Cash Change, Discounts &amp; GST</h3>
+            <p>One-tap ₹100 / ₹200 / ₹500 / ₹2000 cash chips show exact change due. Supports flat or % discounts and optional GST inclusive/exclusive.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z" />
+                <path d="M8 7h8" />
+                <path d="M8 11h8" />
+                <path d="M8 15h5" />
+              </svg>
+            </div>
+            <h3>WhatsApp Bills &amp; 58 mm Print</h3>
+            <p>Share clean, itemized bills on WhatsApp or print directly to 58 mm thermal receipt printers without extra apps.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+                <path d="M8 7h6" />
+                <path d="M8 11h8" />
+              </svg>
+            </div>
+            <h3>Udhar Khata &amp; Reminders</h3>
+            <p>Track customer credit, log Cash or UPI repayments, and send polite pending-balance reminders in English, Hinglish, Hindi, or Marathi.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3v18h18" />
+                <path d="m19 9-5 5-4-4-3 3" />
+              </svg>
+            </div>
+            <h3>Daily Hisaab Summary</h3>
+            <p>See total sales, bill count, Cash/UPI/Udhar split, GST collected, and voided bills for any date — shareable in one tap.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
+                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+              </svg>
+            </div>
+            <h3>App Lock &amp; Local Backups</h3>
+            <p>Keep counter billing open while locking Khata, Hisaab, and Settings behind a PIN. Export CSVs and AES-256-GCM encrypted backups to <code>Downloads/GintiPOS/</code>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Languages Band -->
+    <section class="section lang-band">
+      <div class="container lang-inner">
+        <div>
+          <p class="section-kicker">Made for Indian Shops</p>
+          <h2>One tap switches the entire app language</h2>
+          <p class="section-sub">
+            From billing buttons and receipts to udhar reminders and privacy notices — every screen speaks the language you and your staff prefer.
+          </p>
+        </div>
+        <div class="lang-pills" aria-label="Supported languages">
+          <div class="lang-pill"><strong>English</strong><span>Default</span></div>
+          <div class="lang-pill"><strong>Hinglish</strong><span>Hindi in English letters</span></div>
+          <div class="lang-pill"><strong>हिंदी</strong><span>Devanagari Hindi</span></div>
+          <div class="lang-pill"><strong>मराठी</strong><span>Marathi</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Simple Setup</p>
+          <h2>Start billing in 3 easy steps</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <h3>Request Shop Access</h3>
+            <p>Send a quick email to <strong>gintipos@gmail.com</strong> with your shop name to receive your account credentials and Android installation instructions.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <h3>Add Items &amp; UPI ID</h3>
+            <p>Sign in, load sample items or import your catalog using CSV, and add your own shop name and UPI ID inside Settings.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <h3>Bill Online or Offline</h3>
+            <p>Scan, weigh, collect Cash/UPI/Udhar, and save regular backups straight to your phone's <code>Downloads/GintiPOS/</code> folder.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy & Honest Notice -->
+    <section id="privacy" class="section">
+      <div class="container">
+        <div class="notice-grid">
+          <div class="notice-card notice-teal">
+            <h2>Your shop data stays on your device</h2>
+            <p>
+              GintiPOS only stores your account login and subscription details on our backend so device access stays protected. Your products, bills, GST figures, and customer <em>udhar khata</em> stay locally inside your phone.
+            </p>
+            <ul class="feature-bullets">
+              <li>Aligned with India's DPDP Act, 2023</li>
+              <li>No ads, no analytics trackers, no data selling</li>
+              <li>Optional AES-256-GCM password-locked backups (<code>.gintipos.enc</code>)</li>
+            </ul>
+            <div class="notice-links">
+              <a href="./privacy-policy.html">Read Privacy Policy →</a>
+              <a href="./terms.html">Read Terms of Service →</a>
+            </div>
+          </div>
+
+          <div class="notice-card notice-amber">
+            <h2>Clear note on UPI payments</h2>
+            <p>
+              GintiPOS displays standard <code>upi://pay?...</code> QR codes showing the exact payable bill amount. <strong>It does not connect to banks, NPCI, or payment gateways and does not automatically verify whether money has arrived.</strong>
+            </p>
+            <p>
+              Always confirm incoming payments on your own UPI app or soundbox before handing over goods or marking a bill paid.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Email-Only Access CTA -->
+    <section id="get-access" class="section section-cta">
+      <div class="container">
+        <div class="cta-box">
+          <h2>Ready to try GintiPOS at your shop counter?</h2>
+          <p>
+            GintiPOS is provided to shops directly via email. Write to us with your shop name and city to request access and the Android download link.
+          </p>
+          <div class="cta-actions">
+            <a
+              class="btn btn-white btn-lg"
+              href="mailto:gintipos@gmail.com?subject=GintiPOS%20Access%20%26%20Download%20Request&amp;body=Hello%20GintiPOS%20Team%2C%0A%0AI%20would%20like%20to%20request%20access%20and%20the%20Android%20download%20link%20for%20my%20shop.%0A%0AShop%20name%3A%20%0ACity%3A%20"
+            >
+              Email gintipos@gmail.com
+            </a>
+            <button type="button" class="btn btn-outline-light btn-lg" id="copyEmailBtn">
+              Copy Email Address
+            </button>
+          </div>
+          <p class="cta-footnote">Coming soon on Indus Appstore &amp; Samsung Galaxy Store · Android package: <code>com.gintipos.app</code></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/icon.svg" alt="" width="28" height="28" />
+        <div>
+          <strong>GintiPOS</strong>
+          <span>Simple Offline Shop Billing · <code>com.gintipos.app</code></span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="./privacy-policy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="mailto:gintipos@gmail.com">gintipos@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

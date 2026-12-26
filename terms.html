@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service — GintiPOS</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f4f6f5;
+      color: #111817;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: #fff;
+      border: 1px solid #d9e1dd;
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 { margin: 0 0 6px; font-size: 26px; }
+    h2 { margin: 24px 0 8px; font-size: 17px; color: #0f524c; }
+    p, li { font-size: 14px; color: #2b3633; }
+    .meta { font-size: 12px; color: #4b5954; margin-bottom: 18px; }
+    a { color: #0f766e; }
+  </style>
+</head>
+<body>
+  <main>
+    <p style="margin:0 0 12px;font-size:13px;"><a href="./" style="font-weight:700;text-decoration:none;">← Back to GintiPOS</a></p>
+    <h1>Terms of Service — GintiPOS</h1>
+    <p class="meta">Effective date: December 25, 2026</p>
+
+    <h2>1. Subscription &amp; Access</h2>
+    <p>GintiPOS is provided on a flat, time-bound subscription plan using login credentials issued by the administrator. Each account is limited to the configured maximum number of active devices (default: 1 device) and supports offline billing for the configured grace period (default: 4 days since last online verification, never past subscription expiry).</p>
+
+    <h2>2. No Automatic UPI Verification</h2>
+    <p>GintiPOS generates standard <code>upi://pay?...</code> QR codes showing the exact payable amount. <strong>GintiPOS does not connect to banks, NPCI, or payment gateways and does not automatically verify whether money has been received.</strong> Shopkeepers must always confirm incoming payment in their own UPI app or soundbox before handing over goods or marking a bill paid.</p>
+
+    <h2>3. Local Data &amp; Backups</h2>
+    <p>All product catalogs, bills, and <em>udhar khata</em> entries are stored locally on the user's device. The user is responsible for taking regular backups using <strong>Settings → Backup &amp; Restore</strong> and safeguarding passwords for encrypted <code>.gintipos.enc</code> files.</p>
+
+    <h2>4. Tax, Accounting &amp; Legal Compliance</h2>
+    <p>GintiPOS is a shop billing and record-keeping helper, not official GST filing software or accounting advice. Shopkeepers remain responsible for verifying tax rates, invoice compliance, and obtaining customer permission before storing phone numbers or sending WhatsApp bills/reminders.</p>
+
+    <h2>5. Acceptable Use &amp; Account Suspension</h2>
+    <p>Sharing login credentials beyond the shop's permitted device limit, attempting to bypass subscription checks, or unlawful use may result in temporary suspension or termination of access.</p>
+
+    <h2>6. Cancellations &amp; Refunds</h2>
+    <p>Subscriptions run for the agreed validity period and do not auto-renew. Subscription fees are non-refundable once an account is activated. For billing disputes or technical issues preventing access, contact support at <strong>gintipos@gmail.com</strong>.</p>
+
+    <h2>7. Limitation of Liability</h2>
+    <p>GintiPOS is provided "as is" without guarantee of business earnings or uninterrupted third-party services (such as WhatsApp, UPI apps, or mobile networks). To the maximum extent permitted by law, total liability is limited to the subscription fee paid for the current billing period.</p>
+
+    <h2>8. Privacy &amp; Contact</h2>
+    <p>See our <a href="./privacy-policy.html">Privacy Policy</a> for details on data handling and DPDP rights. Support contact: <strong>gintipos@gmail.com</strong>.</p>
+  </main>
+</body>
+</html>
