@@ -349,6 +349,10 @@ code {
 }
 
 /* Sections */
+section[id] {
+  scroll-margin-top: 72px;
+}
+
 .section {
   padding: 64px 0;
 }
@@ -385,6 +389,131 @@ code {
   margin: 12px 0 0;
   font-size: 15px;
   color: var(--muted);
+}
+
+/* Video Tutorial Section */
+.section-tutorial {
+  background: var(--bg);
+}
+
+.tutorial-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+@media (min-width: 860px) {
+  .tutorial-grid {
+    grid-template-columns: 360px 1fr;
+    gap: 48px;
+    align-items: start;
+  }
+}
+
+.tutorial-player-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.phone-video {
+  width: 100%;
+  max-width: 310px;
+  padding: 10px;
+}
+
+.phone-video video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  border-radius: 26px;
+  background: #0b2f2b;
+  object-fit: cover;
+}
+
+.tutorial-actions {
+  display: flex;
+  justify-content: center;
+}
+
+.tutorial-chapters {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+}
+
+.tutorial-chapters h3 {
+  margin: 0;
+  font-size: 20px;
+  letter-spacing: -0.015em;
+}
+
+.tutorial-note {
+  margin: 4px 0 16px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.chapter-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+@media (min-width: 540px) {
+  .chapter-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.chapter-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.chapter-item:hover {
+  border-color: var(--teal);
+  background: var(--teal-soft);
+}
+
+.chapter-item.is-active {
+  border-color: var(--teal);
+  background: var(--teal);
+  color: #ffffff;
+}
+
+.chapter-time {
+  flex-shrink: 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: rgba(15, 118, 110, 0.12);
+  color: var(--teal-dark);
+}
+
+.chapter-item.is-active .chapter-time {
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
 }
 
 /* Interactive Screenshot Showcase */

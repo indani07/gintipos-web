@@ -53,8 +53,9 @@
       </a>
 
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#features">Features</a>
+        <a href="#tutorial">Tutorial</a>
         <a href="#screenshots">Screenshots</a>
+        <a href="#features">Features</a>
         <a href="#how-it-works">How It Works</a>
         <a href="#privacy">Privacy</a>
       </nav>
@@ -88,7 +89,7 @@
               </svg>
               Request App Download
             </a>
-            <a class="btn btn-secondary btn-lg" href="#screenshots">See App Screens</a>
+            <a class="btn btn-secondary btn-lg" href="#tutorial">Watch Hindi Tutorial</a>
           </div>
 
           <div class="hero-meta">
@@ -141,6 +142,93 @@
         <div class="trust-item">
           <strong>Direct Email Support</strong>
           <span>Simple B2B shop accounts via gintipos@gmail.com</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hindi Tutorial Video -->
+    <section id="tutorial" class="section section-tutorial">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Video Tutorial (हिंदी)</p>
+          <h2>Learn GintiPOS in ~3 minutes</h2>
+          <p class="section-sub">
+            Watch the complete step-by-step Hindi walkthrough — vertical 9:16 video designed for mobile viewing. Tap any chapter below to jump directly to that topic.
+          </p>
+        </div>
+
+        <div class="tutorial-grid">
+          <div class="tutorial-player-wrap">
+            <div class="phone-frame phone-video">
+              <video
+                id="tutorialVideo"
+                controls
+                playsinline
+                preload="metadata"
+                poster="./assets/tutorial-poster.png"
+                aria-label="GintiPOS complete Hindi tutorial video"
+              >
+                <source src="./assets/gintipos-hindi-tutorial.mp4" type="video/mp4" />
+                Your browser does not support embedded video.
+              </video>
+            </div>
+            <div class="tutorial-actions">
+              <a class="btn btn-secondary btn-sm" href="./assets/gintipos-hindi-tutorial.mp4" download="GintiPOS-Hindi-Tutorial.mp4">
+                Download Video (5.9 MB)
+              </a>
+            </div>
+          </div>
+
+          <div class="tutorial-chapters">
+            <h3>Jump to Chapter</h3>
+            <p class="tutorial-note">11 chapters · 3m 35s · Hindi voiceover</p>
+            <div class="chapter-list" id="chapterList">
+              <button type="button" class="chapter-item is-active" data-time="0">
+                <span class="chapter-time">0:00</span>
+                <span class="chapter-title">Intro — GintiPOS Overview</span>
+              </button>
+              <button type="button" class="chapter-item" data-time="17">
+                <span class="chapter-time">0:17</span>
+                <span class="chapter-title">Login, Shop Setup &amp; UPI ID</span>
+              </button>
+              <button type="button" class="chapter-item" data-time="37">
+                <span class="chapter-time">0:37</span>
+                <span class="chapter-title">4 Languages Switcher</span>
+              </button>
+              <button type="button" class="chapter-item" data-time="55">
+                <span class="chapter-time">0:55</span>
+                <span class="chapter-title">Add Items &amp; Import CSV</span>
+              </button>
+              <button type="button" class="chapter-item" data-time="77">
+                <span class="chapter-time">1:17</span>
+                <span class="chapter-title">Barcode Generator &amp; Labels</span>
+              </button>
+              <button type="button" class="chapter-item" data-time="93">
+                <span class="chapter-time">1:33</span>
+                <span class="chapter-title">Stock, Batches &amp; Expiry</span>
+              </button>
+              <button type="button" class="chapter-item" data-time="112">
+                <span class="chapter-time">1:52</span>
+                <span class="chapter-title">Fast Billing &amp; Discounts</span>
+              </button>
+              <button type="button" class="chapter-item" data-time="132">
+                <span class="chapter-time">2:12</span>
+                <span class="chapter-title">Cart Check &amp; GST Total</span>
+              </button>
+              <button type="button" class="chapter-item" data-time="150">
+                <span class="chapter-time">2:30</span>
+                <span class="chapter-title">UPI QR, Cash &amp; Udhar Checkout</span>
+              </button>
+              <button type="button" class="chapter-item" data-time="172">
+                <span class="chapter-time">2:52</span>
+                <span class="chapter-title">Udhar Khata &amp; Daily Hisaab</span>
+              </button>
+              <button type="button" class="chapter-item" data-time="191">
+                <span class="chapter-time">3:11</span>
+                <span class="chapter-title">Backup, Restore &amp; App Lock</span>
+              </button>
+            </div>
+          </div>
         </div>
       </div>
     </section>

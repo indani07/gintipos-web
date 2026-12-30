@@ -124,6 +124,31 @@ thumbs.forEach((thumb) => {
 document.getElementById('prevScreen')?.addEventListener('click', () => showScreen(current - 1));
 document.getElementById('nextScreen')?.addEventListener('click', () => showScreen(current + 1));
 
+// Tutorial video chapter jump buttons
+const tutorialVideo = document.getElementById('tutorialVideo');
+const chapterBtns = Array.from(document.querySelectorAll('.chapter-item'));
+if (tutorialVideo && chapterBtns.length > 0) {
+  chapterBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const targetSec = Number(btn.dataset.time) || 0;
+      tutorialVideo.currentTime = targetSec;
+      tutorialVideo.play().catch(() => {});
+      chapterBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+    });
+  });
+
+  tutorialVideo.addEventListener('timeupdate', () => {
+    const t = tutorialVideo.currentTime;
+    let activeBtn = chapterBtns[0];
+    for (const btn of chapterBtns) {
+      if (t >= (Number(btn.dataset.time) || 0)) {
+        activeBtn = btn;
+      }
+    }
+    chapterBtns.forEach((b) => b.classList.toggle('is-active', b === activeBtn));
+  });
+}
+
 // Copy email button feedback
 const copyBtn = document.getElementById('copyEmailBtn');
 if (copyBtn) {
